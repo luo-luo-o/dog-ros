@@ -1,13 +1,13 @@
-"""以固定周期执行一个参考片段。"""
+"""以固定周期在进程内执行参考片段，用于离线回归与等价性校验。"""
 
 from dog_controller.controller import Controller
 from dog_controller.interfaces import RobotObservation
 from dog_policy.bundle import PERIOD_NS, Bundle
-from dog_policy.tracker import Tracker
+from dog_policy.motion import Motion
+from dog_policy.runner import PolicyRunner
 
 from .backend import MujocoBackend
 from .config import MAX_GRAVITY_Z_ERROR, MAX_HEIGHT_ERROR, PHYSICS_STEP_NS, SUBSTEPS
-from .motion import Motion
 
 
 class Episode:
@@ -16,7 +16,8 @@ class Episode:
             raise ValueError("Physics timestep and policy period do not match")
         self.backend = backend
         self.controller = Controller(backend)
-        self.tracker = Tracker(bundle)
+        self.runner = PolicyRunner(bundle, mode="clip", motion=motion)
+        self.tracker = self.runner.tracker
         self.motion = motion
         self.running = False
         self.frame = 0
@@ -25,7 +26,7 @@ class Episode:
     def play(self) -> RobotObservation:
         self.running = False
         self.backend.reset(self.motion)
-        self.tracker.reset()
+        self.runner.reset()
         self.frame = 0
         observation = self.controller.read()
         self.running = True
@@ -33,20 +34,26 @@ class Episode:
 
     def stop(self) -> None:
         self.running = False
+        self.runner.stop()
 
     def step(self) -> RobotObservation:
         if not self.running:
             raise RuntimeError("Playback is paused")
         frame = self.frame
-        observation = self._advance(
-            self.motion.goal(frame), self.motion.root_position[frame, 2], self.motion.gravity_body[frame, 2],
-        )
-        if self.frame == len(self.motion):
+        observation = self.controller.read()
+        targets = self.runner.step(observation, tuple(map(float, self.backend.root_quaternion)), check_gravity=False)
+        if targets is None:
             self.stop()
-        return observation
+            raise RuntimeError("Playback is paused")
+        return self._advance(
+            targets,
+            float(self.motion.root_position[frame, 2]),
+            float(self.motion.gravity_body[frame, 2]),
+            stop_at_end=True,
+        )
 
-    def _advance(self, goal, reference_height, reference_gravity_z) -> RobotObservation:
-        self.controller.submit(self._joint_targets(goal))
+    def _advance(self, targets, reference_height: float, reference_gravity_z: float, *, stop_at_end: bool) -> RobotObservation:
+        self.controller.submit(targets)
         self.backend.advance(SUBSTEPS)
         self.frame += 1
         self.time_ns += PERIOD_NS
@@ -56,7 +63,6 @@ class Episode:
         if height_error > MAX_HEIGHT_ERROR or gravity_error > MAX_GRAVITY_Z_ERROR:
             self.stop()
             raise RuntimeError(f"Root height or orientation error exceeded the limit at frame {self.frame}")
+        if stop_at_end and self.frame == len(self.motion):
+            self.stop()
         return observation
-
-    def _joint_targets(self, goal):
-        return self.tracker.predict(self.controller.read(), goal)

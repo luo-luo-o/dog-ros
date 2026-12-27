@@ -12,7 +12,12 @@ setup(
     install_requires=["setuptools"],
     maintainer="dog-ros",
     maintainer_email="maintainers@example.invalid",
-    description="Quadruped policy inference and version management",
+    description="Quadruped policy inference, reference generation and version management",
     license="Unspecified",
-    entry_points={"console_scripts": ['policy = dog_policy.cli:main']},
+    entry_points={
+        "console_scripts": [
+            "policy = dog_policy.cli:main",
+            "infer = dog_policy.node:main",
+        ]
+    },
 )

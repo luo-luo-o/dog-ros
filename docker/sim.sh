@@ -84,7 +84,7 @@ fi
 exec_env+=(-e "DOG_BUILD_ROOT=$build_root" -e "DOG_INSTALL=$build_root/install")
 
 if (( $# == 0 )); then
-    set -- ros2 run dog_sim simulate
+    set -- ros2 run dog_sim stack
 fi
 if [[ $1 != --build ]] && ! docker compose exec -T sim test -f "$build_root/install/setup.bash"; then
     set -- --build "$@"
