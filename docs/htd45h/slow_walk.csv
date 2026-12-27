@@ -1,0 +1,13 @@
+joint_name,servo_id,relative_joint_min_deg,relative_joint_max_deg,design_min_unit,design_max_unit,hardware_verified,status
+FL_hip_joint,3,-9.594068,9.594068,463,537,false,offline_design
+FL_thigh_joint,7,32.991301,70.046763,228,372,false,offline_design
+FL_calf_joint,11,-25.376934,1.534892,401,506,false,offline_design
+FR_hip_joint,4,-9.594068,9.594068,463,537,false,offline_design
+FR_thigh_joint,8,32.991301,70.046763,628,772,false,offline_design
+FR_calf_joint,12,-25.376934,1.534892,494,599,false,offline_design
+RL_hip_joint,2,-9.594068,9.594068,463,537,false,offline_design
+RL_thigh_joint,6,32.991301,70.046763,228,372,false,offline_design
+RL_calf_joint,10,-25.376934,1.534892,401,506,false,offline_design
+RR_hip_joint,1,-9.594068,9.594068,463,537,false,offline_design
+RR_thigh_joint,5,32.991301,70.046763,628,772,false,offline_design
+RR_calf_joint,9,-25.376934,1.534892,494,599,false,offline_design

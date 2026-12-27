@@ -1,0 +1,4 @@
+servo_id,old_reference_unit,old_reported_min_unit,old_reported_max_unit,noise_std_min_unit,noise_std_max_unit,sample_rate_hz
+2,400,250,550,0,0.261,5
+6,525,250,750,0.2,0.5,20
+10,845,300,1000,0.17,1.15,5
