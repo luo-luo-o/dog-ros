@@ -101,6 +101,8 @@ python3 tests/check_training_alignment.py ../supermimic-quadruped
 
 延迟与舵机响应仿真使用统一环境变量 `DOG_PROFILE=baseline|timing|servo` 与单一总延迟 `DOG_DELAY_MS`（训练默认 100 ms = 0.1 s），详见 [HTD-45H 仿真对齐说明](docs/htd45h/simulation.md) 与 [标定文档](docs/htd45h/README.md)。
 
+离线复现 ID6 单次阶跃时，按[滞后标定结果](docs/htd45h/README.md#id6-阶跃滞后)取基础等效滞后 0.15 s。总等效滞后为指令运动时长加 0.15 s。例如，250 ms 指令对应 400 ms 总延迟。该估计不自动改变训练默认值。
+
 实物检查从宿主机运行以下命令，等构建完成后进入容器：
 
 ```bash

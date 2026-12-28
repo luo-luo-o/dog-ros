@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "servo_model": "HTD-45H",
   "reference_pose": "kneeling_500",
   "hardware_ready": false,
@@ -21,8 +21,20 @@
       "K": 0.7,
       "T_s": 0.1,
       "K_T_status": "inherited",
-      "L_s": null,
-      "L_status": "pending_review",
+      "L_s": 0.15,
+      "L_status": "offline_step_model_estimate",
+      "L_definition": "base_effective_lag",
+      "effective_delay_formula": "L_eff_s = command_duration_ms / 1000 + L_s",
+      "L_fit": {
+        "source_servo_id": 6,
+        "setup": "inverted_suspended",
+        "start_unit": 500,
+        "target_unit": 510,
+        "command_durations_ms": [250, 500],
+        "diagnostic_only_durations_ms": [100],
+        "unrounded_grid_estimate_s": 0.148,
+        "explicit_interpolation": false
+      },
       "training_total_delay_s": 0.1,
       "historical_effective_L_s": 0.445,
       "historical_L_range_s": [
