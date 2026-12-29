@@ -229,3 +229,11 @@ training_repo="$HOME/workspace/supermimic-quadruped"
 - 全部 5 个版本显式 `ros2 run dog_policy policy check` 通过，`unittest` **13/13**、`tests/ros_smoke.py`（`max_diff = 0.00e+00`）通过。
 - `dog-v3-servo-200ms` 在容器留出集 `servo_100ms` 下 **62/62（100.0%）**、`servo_200ms` 下 **61/62（98.4%）** 存活（唯一失败 `ai4a_D1_053_KAN01_001_s8` @ f42），关节 RMSE 最优（`0.21378 rad`）；但在 `servo_200ms` 下漂移偏大（`xy 0.45388 m / yaw 0.53320 rad`）、遥控直行保守（`0.14 m/s` 档 `-0.017 m`），去掉舵机低通后的 `timing_100ms/200ms` 下跌至 `58.1% / 62.9%`。
 - 完整报告与原始数据：[sim_inference_report.md](../out/sim_eval_v4/sim_inference_report.md) · [benchmark_results.json](../out/sim_eval_v4/benchmark_results.json) · [holdout62_results.json](../out/sim_eval_v4/holdout62_results.json)（大体积 `.mp4` 视频保存在本地 `out/sim_eval_v4/videos/`，已由 `.gitignore` 排除）。
+
+## v5 闭环仿真对照（`dog-v4-servo-200ms-b0` / `b1` vs `V3`，2026-12-29）
+
+新增两个 V4 训练导出部署包（`dog-v4-servo-200ms-b0`：修时钟/`raw` WM；`dog-v4-servo-200ms-b1`：修时钟/显式舵机执行链 `servo` WM），均来自 `dog/fix-delay-clock-wm`（`97535d67`），未修改 `dog-v2`、`dog-v3-*` 与 `active`。在 `dog-ros:sim` 容器内与 `dog-v3-servo-200ms` 同条件完成 3 策略 × 5 执行工况基准测试、62 条留出集只读挂载对照及 14 条 `1280×720 @ 50 fps` 近景视频抽帧审查（12 条 `PASS`、2 条 `WARN`）：
+
+- 两个新版本均通过 PyTorch→ONNX 逐帧校验（`max_abs_error` `1.67e-06 / 2.03e-06`）及显式 `ros2 run dog_policy policy check`；`unittest` **13/13**（`14.714 s`）、`tests/ros_smoke.py`（`max_diff = 0.00e+00`）通过。
+- `servo_200ms` 下 `dog-v3-servo-200ms` 逐位复现 `v4` 结果（**61/62**，唯一失败 `s8` @ f42，`xy 0.45388 m / yaw 0.53320 rad / jrmse 0.21378 rad`）；**`B0`** 达到 **62/62**（`0.48409 m / 0.52088 rad / 0.21050 rad`）；**`B1`** 达到 **62/62** 且漂移与跟踪全面领先（**`xy 0.27950 m` `-38.4%`、`yaw 0.14958 rad` `-71.9%`、`jrmse 0.18672 rad` `-12.7%`**；默认片段 `yaw` `-85.3%`）。同时记录专精化权衡：`B1` 在零延迟 `baseline_0ms` 留出集完成率降至 `39/62`，遥控低速直行仍偏保守。
+- 完整报告与原始数据：[sim_inference_report.md](../out/sim_eval_v5/sim_inference_report.md) · [benchmark_results.json](../out/sim_eval_v5/benchmark_results.json) · [holdout62_results.json](../out/sim_eval_v5/holdout62_results.json)（`.mp4` 视频保存在本地 `out/sim_eval_v5/videos/`，已由 `.gitignore` 排除）。

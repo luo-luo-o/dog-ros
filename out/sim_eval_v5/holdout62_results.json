@@ -1,0 +1,2027 @@
+{
+  "total_s": 316.96,
+  "summaries": [
+    {
+      "policy": "dog-v3-servo-200ms",
+      "profile": "baseline_0ms",
+      "lag_substeps": 0,
+      "clip_count": 62,
+      "completed_clips": 51,
+      "failed_clips": 11,
+      "completion_rate": 0.8226,
+      "steps": 11676,
+      "frames": 13056,
+      "step_survival_rate": 0.8943,
+      "step_weighted_xy_drift_m": 0.44316,
+      "step_weighted_yaw_drift_rad": 0.504,
+      "step_weighted_joint_rmse_rad": 0.26159,
+      "failed_clip_names": [
+        "ai4a_D1_047z_KAN01_004_s4",
+        "ai4a_D1_047z_KAN01_004_s5",
+        "ai4a_D1_047z_KAN01_004_s6_mirror",
+        "ai4a_D1_053_KAN01_001_s19_mirror",
+        "ai4a_D1_053_KAN01_001_s44_mirror",
+        "ai4a_D1_ex03_KAN02_012_s22_mirror",
+        "ai4a_D1_ex03_KAN02_012_s24",
+        "ai4a_D1_ex03_KAN02_012_s41_mirror",
+        "tencent_dog_hit_001_s2",
+        "tencent_dog_star_walk_003_s0",
+        "tencent_dog_star_walk_003_s5_mirror"
+      ],
+      "failed_details": [
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s4",
+          "category": "turn",
+          "steps": 25,
+          "frames": 111,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 25"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s5",
+          "category": "turn",
+          "steps": 32,
+          "frames": 114,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 32"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s6_mirror",
+          "category": "turn_in_place",
+          "steps": 60,
+          "frames": 260,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 60"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s19_mirror",
+          "category": "turn",
+          "steps": 43,
+          "frames": 103,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 43"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s44_mirror",
+          "category": "turn",
+          "steps": 46,
+          "frames": 102,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 46"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22_mirror",
+          "category": "walk",
+          "steps": 187,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 187"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s24",
+          "category": "trot",
+          "steps": 43,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 43"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s41_mirror",
+          "category": "turn",
+          "steps": 56,
+          "frames": 108,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 56"
+        },
+        {
+          "clip": "tencent_dog_hit_001_s2",
+          "category": "walk",
+          "steps": 40,
+          "frames": 101,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 40"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s0",
+          "category": "turn",
+          "steps": 139,
+          "frames": 179,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 139"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s5_mirror",
+          "category": "trot",
+          "steps": 138,
+          "frames": 396,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 138"
+        }
+      ],
+      "elapsed_s": 17.54
+    },
+    {
+      "policy": "dog-v4-servo-200ms-b0",
+      "profile": "baseline_0ms",
+      "lag_substeps": 0,
+      "clip_count": 62,
+      "completed_clips": 56,
+      "failed_clips": 6,
+      "completion_rate": 0.9032,
+      "steps": 11787,
+      "frames": 13056,
+      "step_survival_rate": 0.9028,
+      "step_weighted_xy_drift_m": 0.39025,
+      "step_weighted_yaw_drift_rad": 0.68495,
+      "step_weighted_joint_rmse_rad": 0.27025,
+      "failed_clip_names": [
+        "ai4a_D1_047z_KAN01_004_s5_mirror",
+        "ai4a_D1_053_KAN01_001_s20",
+        "ai4a_D1_053_KAN01_001_s21",
+        "ai4a_D1_053_KAN01_001_s44",
+        "ai4a_D1_ex03_KAN02_012_s22",
+        "ai4a_D1_ex03_KAN02_012_s22_mirror"
+      ],
+      "failed_details": [
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s5_mirror",
+          "category": "turn",
+          "steps": 33,
+          "frames": 114,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 33"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s20",
+          "category": "walk",
+          "steps": 39,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 39"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s21",
+          "category": "walk",
+          "steps": 161,
+          "frames": 162,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 161"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s44",
+          "category": "turn",
+          "steps": 65,
+          "frames": 102,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 65"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22",
+          "category": "walk",
+          "steps": 41,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 41"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22_mirror",
+          "category": "walk",
+          "steps": 78,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 78"
+        }
+      ],
+      "elapsed_s": 21.47
+    },
+    {
+      "policy": "dog-v4-servo-200ms-b1",
+      "profile": "baseline_0ms",
+      "lag_substeps": 0,
+      "clip_count": 62,
+      "completed_clips": 39,
+      "failed_clips": 23,
+      "completion_rate": 0.629,
+      "steps": 9983,
+      "frames": 13056,
+      "step_survival_rate": 0.7646,
+      "step_weighted_xy_drift_m": 0.26671,
+      "step_weighted_yaw_drift_rad": 0.44138,
+      "step_weighted_joint_rmse_rad": 0.2939,
+      "failed_clip_names": [
+        "ai4a_D1_047z_KAN01_004_s4",
+        "ai4a_D1_047z_KAN01_004_s4_mirror",
+        "ai4a_D1_047z_KAN01_004_s5",
+        "ai4a_D1_047z_KAN01_004_s5_mirror",
+        "ai4a_D1_053_KAN01_001_s4",
+        "ai4a_D1_053_KAN01_001_s4_mirror",
+        "ai4a_D1_053_KAN01_001_s8_mirror",
+        "ai4a_D1_053_KAN01_001_s21_mirror",
+        "ai4a_D1_053_KAN01_001_s27",
+        "ai4a_D1_ex03_KAN02_012_s22_mirror",
+        "ai4a_D1_ex03_KAN02_012_s24",
+        "ai4a_D1_ex03_KAN02_012_s24_mirror",
+        "ai4a_D1_ex03_KAN02_012_s41",
+        "ai4a_D1_ex03_KAN02_012_s46_mirror",
+        "tencent_dog_hit_001_s0",
+        "tencent_dog_star_walk_003_s0",
+        "tencent_dog_star_walk_003_s0_mirror",
+        "tencent_dog_star_walk_003_s5",
+        "tencent_dog_star_walk_003_s5_mirror",
+        "tencent_dog_star_walk_003_s6",
+        "tencent_dog_star_walk_003_s6_mirror",
+        "tencent_dog_star_walk_003_s7_mirror",
+        "tencent_dog_star_walk_003_s8_mirror"
+      ],
+      "failed_details": [
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s4",
+          "category": "turn",
+          "steps": 77,
+          "frames": 111,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 77"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s4_mirror",
+          "category": "turn",
+          "steps": 90,
+          "frames": 111,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 90"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s5",
+          "category": "turn",
+          "steps": 47,
+          "frames": 114,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 47"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s5_mirror",
+          "category": "turn",
+          "steps": 35,
+          "frames": 114,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 35"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s4",
+          "category": "turn",
+          "steps": 92,
+          "frames": 187,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 92"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s4_mirror",
+          "category": "turn",
+          "steps": 70,
+          "frames": 187,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 70"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s8_mirror",
+          "category": "walk",
+          "steps": 102,
+          "frames": 159,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 102"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s21_mirror",
+          "category": "walk",
+          "steps": 156,
+          "frames": 162,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 156"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s27",
+          "category": "turn",
+          "steps": 43,
+          "frames": 104,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 43"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22_mirror",
+          "category": "walk",
+          "steps": 67,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 67"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s24",
+          "category": "trot",
+          "steps": 38,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 38"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s24_mirror",
+          "category": "trot",
+          "steps": 46,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 46"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s41",
+          "category": "turn",
+          "steps": 44,
+          "frames": 108,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 44"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s46_mirror",
+          "category": "trot",
+          "steps": 35,
+          "frames": 125,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 35"
+        },
+        {
+          "clip": "tencent_dog_hit_001_s0",
+          "category": "turn",
+          "steps": 82,
+          "frames": 826,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 82"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s0",
+          "category": "turn",
+          "steps": 114,
+          "frames": 179,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 114"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s0_mirror",
+          "category": "turn",
+          "steps": 81,
+          "frames": 179,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 81"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s5",
+          "category": "trot",
+          "steps": 101,
+          "frames": 396,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 101"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s5_mirror",
+          "category": "trot",
+          "steps": 233,
+          "frames": 396,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 233"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s6",
+          "category": "trot",
+          "steps": 53,
+          "frames": 140,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 53"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s6_mirror",
+          "category": "trot",
+          "steps": 28,
+          "frames": 140,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 28"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s7_mirror",
+          "category": "turn",
+          "steps": 44,
+          "frames": 128,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 44"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s8_mirror",
+          "category": "turn",
+          "steps": 80,
+          "frames": 128,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 80"
+        }
+      ],
+      "elapsed_s": 15.73
+    },
+    {
+      "policy": "dog-v3-servo-200ms",
+      "profile": "timing_100ms",
+      "lag_substeps": 20,
+      "clip_count": 62,
+      "completed_clips": 36,
+      "failed_clips": 26,
+      "completion_rate": 0.5806,
+      "steps": 8593,
+      "frames": 13056,
+      "step_survival_rate": 0.6582,
+      "step_weighted_xy_drift_m": 0.35274,
+      "step_weighted_yaw_drift_rad": 0.60943,
+      "step_weighted_joint_rmse_rad": 0.28797,
+      "failed_clip_names": [
+        "ai4a_D1_013_KAN01_001_s3",
+        "ai4a_D1_047z_KAN01_004_s4",
+        "ai4a_D1_047z_KAN01_004_s5",
+        "ai4a_D1_047z_KAN01_004_s5_mirror",
+        "ai4a_D1_047z_KAN01_004_s6_mirror",
+        "ai4a_D1_053_KAN01_001_s4",
+        "ai4a_D1_053_KAN01_001_s8",
+        "ai4a_D1_053_KAN01_001_s8_mirror",
+        "ai4a_D1_053_KAN01_001_s19",
+        "ai4a_D1_053_KAN01_001_s21",
+        "ai4a_D1_053_KAN01_001_s21_mirror",
+        "ai4a_D1_053_KAN01_001_s44_mirror",
+        "ai4a_D1_ex03_KAN02_012_s15",
+        "ai4a_D1_ex03_KAN02_012_s22",
+        "ai4a_D1_ex03_KAN02_012_s22_mirror",
+        "ai4a_D1_ex03_KAN02_012_s24",
+        "ai4a_D1_ex03_KAN02_012_s24_mirror",
+        "ai4a_D1_ex03_KAN02_012_s41_mirror",
+        "ai4a_D1_ex03_KAN02_012_s46",
+        "ai4a_D1_ex03_KAN02_012_s46_mirror",
+        "tencent_dog_hit_001_s0",
+        "tencent_dog_hit_001_s0_mirror",
+        "tencent_dog_star_walk_003_s5",
+        "tencent_dog_star_walk_003_s5_mirror",
+        "tencent_dog_star_walk_003_s6",
+        "tencent_dog_star_walk_003_s6_mirror"
+      ],
+      "failed_details": [
+        {
+          "clip": "ai4a_D1_013_KAN01_001_s3",
+          "category": "posture",
+          "steps": 42,
+          "frames": 371,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 42"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s4",
+          "category": "turn",
+          "steps": 53,
+          "frames": 111,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 53"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s5",
+          "category": "turn",
+          "steps": 96,
+          "frames": 114,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 96"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s5_mirror",
+          "category": "turn",
+          "steps": 68,
+          "frames": 114,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 68"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s6_mirror",
+          "category": "turn_in_place",
+          "steps": 67,
+          "frames": 260,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 67"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s4",
+          "category": "turn",
+          "steps": 75,
+          "frames": 187,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 75"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s8",
+          "category": "walk",
+          "steps": 23,
+          "frames": 159,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 23"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s8_mirror",
+          "category": "walk",
+          "steps": 116,
+          "frames": 159,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 116"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s19",
+          "category": "turn",
+          "steps": 92,
+          "frames": 103,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 92"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s21",
+          "category": "walk",
+          "steps": 46,
+          "frames": 162,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 46"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s21_mirror",
+          "category": "walk",
+          "steps": 45,
+          "frames": 162,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 45"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s44_mirror",
+          "category": "turn",
+          "steps": 53,
+          "frames": 102,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 53"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s15",
+          "category": "idle",
+          "steps": 397,
+          "frames": 499,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 397"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22",
+          "category": "walk",
+          "steps": 84,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 84"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22_mirror",
+          "category": "walk",
+          "steps": 150,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 150"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s24",
+          "category": "trot",
+          "steps": 94,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 94"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s24_mirror",
+          "category": "trot",
+          "steps": 38,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 38"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s41_mirror",
+          "category": "turn",
+          "steps": 49,
+          "frames": 108,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 49"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s46",
+          "category": "trot",
+          "steps": 52,
+          "frames": 125,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 52"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s46_mirror",
+          "category": "trot",
+          "steps": 46,
+          "frames": 125,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 46"
+        },
+        {
+          "clip": "tencent_dog_hit_001_s0",
+          "category": "turn",
+          "steps": 380,
+          "frames": 826,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 380"
+        },
+        {
+          "clip": "tencent_dog_hit_001_s0_mirror",
+          "category": "turn",
+          "steps": 87,
+          "frames": 826,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 87"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s5",
+          "category": "trot",
+          "steps": 102,
+          "frames": 396,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 102"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s5_mirror",
+          "category": "trot",
+          "steps": 86,
+          "frames": 396,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 86"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s6",
+          "category": "trot",
+          "steps": 104,
+          "frames": 140,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 104"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s6_mirror",
+          "category": "trot",
+          "steps": 107,
+          "frames": 140,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 107"
+        }
+      ],
+      "elapsed_s": 16.04
+    },
+    {
+      "policy": "dog-v4-servo-200ms-b0",
+      "profile": "timing_100ms",
+      "lag_substeps": 20,
+      "clip_count": 62,
+      "completed_clips": 28,
+      "failed_clips": 34,
+      "completion_rate": 0.4516,
+      "steps": 7427,
+      "frames": 13056,
+      "step_survival_rate": 0.5689,
+      "step_weighted_xy_drift_m": 0.37431,
+      "step_weighted_yaw_drift_rad": 0.68151,
+      "step_weighted_joint_rmse_rad": 0.29808,
+      "failed_clip_names": [
+        "ai4a_D1_013_KAN01_001_s0_mirror",
+        "ai4a_D1_013_KAN01_001_s2_mirror",
+        "ai4a_D1_013_KAN01_001_s3",
+        "ai4a_D1_047z_KAN01_004_s0",
+        "ai4a_D1_047z_KAN01_004_s0_mirror",
+        "ai4a_D1_047z_KAN01_004_s5_mirror",
+        "ai4a_D1_047z_KAN01_004_s6_mirror",
+        "ai4a_D1_053_KAN01_001_s4_mirror",
+        "ai4a_D1_053_KAN01_001_s8_mirror",
+        "ai4a_D1_053_KAN01_001_s20",
+        "ai4a_D1_053_KAN01_001_s20_mirror",
+        "ai4a_D1_053_KAN01_001_s21",
+        "ai4a_D1_053_KAN01_001_s21_mirror",
+        "ai4a_D1_053_KAN01_001_s27_mirror",
+        "ai4a_D1_053_KAN01_001_s34_mirror",
+        "ai4a_D1_053_KAN01_001_s40",
+        "ai4a_D1_053_KAN01_001_s40_mirror",
+        "ai4a_D1_053_KAN01_001_s44",
+        "ai4a_D1_053_KAN01_001_s44_mirror",
+        "ai4a_D1_ex03_KAN02_012_s15",
+        "ai4a_D1_ex03_KAN02_012_s15_mirror",
+        "ai4a_D1_ex03_KAN02_012_s22",
+        "ai4a_D1_ex03_KAN02_012_s22_mirror",
+        "ai4a_D1_ex03_KAN02_012_s24",
+        "ai4a_D1_ex03_KAN02_012_s24_mirror",
+        "ai4a_D1_ex03_KAN02_012_s41",
+        "ai4a_D1_ex03_KAN02_012_s41_mirror",
+        "ai4a_D1_ex03_KAN02_012_s46_mirror",
+        "tencent_dog_hit_001_s0",
+        "tencent_dog_hit_001_s0_mirror",
+        "tencent_dog_star_walk_003_s5_mirror",
+        "tencent_dog_star_walk_003_s7",
+        "tencent_dog_star_walk_003_s7_mirror",
+        "tencent_dog_star_walk_003_s8_mirror"
+      ],
+      "failed_details": [
+        {
+          "clip": "ai4a_D1_013_KAN01_001_s0_mirror",
+          "category": "idle",
+          "steps": 81,
+          "frames": 253,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 81"
+        },
+        {
+          "clip": "ai4a_D1_013_KAN01_001_s2_mirror",
+          "category": "posture",
+          "steps": 150,
+          "frames": 199,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 150"
+        },
+        {
+          "clip": "ai4a_D1_013_KAN01_001_s3",
+          "category": "posture",
+          "steps": 68,
+          "frames": 371,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 68"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s0",
+          "category": "turn",
+          "steps": 53,
+          "frames": 168,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 53"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s0_mirror",
+          "category": "turn",
+          "steps": 45,
+          "frames": 168,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 45"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s5_mirror",
+          "category": "turn",
+          "steps": 68,
+          "frames": 114,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 68"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s6_mirror",
+          "category": "turn_in_place",
+          "steps": 116,
+          "frames": 260,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 116"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s4_mirror",
+          "category": "turn",
+          "steps": 97,
+          "frames": 187,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 97"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s8_mirror",
+          "category": "walk",
+          "steps": 79,
+          "frames": 159,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 79"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s20",
+          "category": "walk",
+          "steps": 85,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 85"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s20_mirror",
+          "category": "walk",
+          "steps": 91,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 91"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s21",
+          "category": "walk",
+          "steps": 67,
+          "frames": 162,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 67"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s21_mirror",
+          "category": "walk",
+          "steps": 81,
+          "frames": 162,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 81"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s27_mirror",
+          "category": "turn",
+          "steps": 50,
+          "frames": 104,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 50"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s34_mirror",
+          "category": "turn",
+          "steps": 52,
+          "frames": 105,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 52"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s40",
+          "category": "idle",
+          "steps": 233,
+          "frames": 267,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 233"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s40_mirror",
+          "category": "idle",
+          "steps": 229,
+          "frames": 267,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 229"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s44",
+          "category": "turn",
+          "steps": 32,
+          "frames": 102,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 32"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s44_mirror",
+          "category": "turn",
+          "steps": 55,
+          "frames": 102,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 55"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s15",
+          "category": "idle",
+          "steps": 55,
+          "frames": 499,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 55"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s15_mirror",
+          "category": "idle",
+          "steps": 66,
+          "frames": 499,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 66"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22",
+          "category": "walk",
+          "steps": 75,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 75"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22_mirror",
+          "category": "walk",
+          "steps": 111,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 111"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s24",
+          "category": "trot",
+          "steps": 47,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 47"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s24_mirror",
+          "category": "trot",
+          "steps": 73,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 73"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s41",
+          "category": "turn",
+          "steps": 39,
+          "frames": 108,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 39"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s41_mirror",
+          "category": "turn",
+          "steps": 99,
+          "frames": 108,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 99"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s46_mirror",
+          "category": "trot",
+          "steps": 104,
+          "frames": 125,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 104"
+        },
+        {
+          "clip": "tencent_dog_hit_001_s0",
+          "category": "turn",
+          "steps": 110,
+          "frames": 826,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 110"
+        },
+        {
+          "clip": "tencent_dog_hit_001_s0_mirror",
+          "category": "turn",
+          "steps": 142,
+          "frames": 826,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 142"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s5_mirror",
+          "category": "trot",
+          "steps": 112,
+          "frames": 396,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 112"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s7",
+          "category": "turn",
+          "steps": 61,
+          "frames": 128,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 61"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s7_mirror",
+          "category": "turn",
+          "steps": 56,
+          "frames": 128,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 56"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s8_mirror",
+          "category": "turn",
+          "steps": 84,
+          "frames": 128,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 84"
+        }
+      ],
+      "elapsed_s": 12.62
+    },
+    {
+      "policy": "dog-v4-servo-200ms-b1",
+      "profile": "timing_100ms",
+      "lag_substeps": 20,
+      "clip_count": 62,
+      "completed_clips": 28,
+      "failed_clips": 34,
+      "completion_rate": 0.4516,
+      "steps": 8359,
+      "frames": 13056,
+      "step_survival_rate": 0.6402,
+      "step_weighted_xy_drift_m": 0.15852,
+      "step_weighted_yaw_drift_rad": 0.30204,
+      "step_weighted_joint_rmse_rad": 0.29784,
+      "failed_clip_names": [
+        "ai4a_D1_047z_KAN01_004_s0",
+        "ai4a_D1_047z_KAN01_004_s4_mirror",
+        "ai4a_D1_053_KAN01_001_s4",
+        "ai4a_D1_053_KAN01_001_s4_mirror",
+        "ai4a_D1_053_KAN01_001_s8",
+        "ai4a_D1_053_KAN01_001_s8_mirror",
+        "ai4a_D1_053_KAN01_001_s19",
+        "ai4a_D1_053_KAN01_001_s20",
+        "ai4a_D1_053_KAN01_001_s20_mirror",
+        "ai4a_D1_053_KAN01_001_s21",
+        "ai4a_D1_053_KAN01_001_s21_mirror",
+        "ai4a_D1_053_KAN01_001_s27",
+        "ai4a_D1_053_KAN01_001_s34",
+        "ai4a_D1_053_KAN01_001_s34_mirror",
+        "ai4a_D1_053_KAN01_001_s44_mirror",
+        "ai4a_D1_ex03_KAN02_012_s22",
+        "ai4a_D1_ex03_KAN02_012_s22_mirror",
+        "ai4a_D1_ex03_KAN02_012_s24",
+        "ai4a_D1_ex03_KAN02_012_s24_mirror",
+        "ai4a_D1_ex03_KAN02_012_s41",
+        "ai4a_D1_ex03_KAN02_012_s41_mirror",
+        "ai4a_D1_ex03_KAN02_012_s46",
+        "ai4a_D1_ex03_KAN02_012_s46_mirror",
+        "tencent_dog_hit_001_s0",
+        "tencent_dog_hit_001_s0_mirror",
+        "tencent_dog_star_walk_003_s0",
+        "tencent_dog_star_walk_003_s0_mirror",
+        "tencent_dog_star_walk_003_s5",
+        "tencent_dog_star_walk_003_s5_mirror",
+        "tencent_dog_star_walk_003_s6",
+        "tencent_dog_star_walk_003_s6_mirror",
+        "tencent_dog_star_walk_003_s7_mirror",
+        "tencent_dog_star_walk_003_s8",
+        "tencent_dog_star_walk_003_s8_mirror"
+      ],
+      "failed_details": [
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s0",
+          "category": "turn",
+          "steps": 96,
+          "frames": 168,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 96"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s4_mirror",
+          "category": "turn",
+          "steps": 42,
+          "frames": 111,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 42"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s4",
+          "category": "turn",
+          "steps": 83,
+          "frames": 187,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 83"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s4_mirror",
+          "category": "turn",
+          "steps": 83,
+          "frames": 187,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 83"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s8",
+          "category": "walk",
+          "steps": 45,
+          "frames": 159,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 45"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s8_mirror",
+          "category": "walk",
+          "steps": 34,
+          "frames": 159,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 34"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s19",
+          "category": "turn",
+          "steps": 65,
+          "frames": 103,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 65"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s20",
+          "category": "walk",
+          "steps": 90,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 90"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s20_mirror",
+          "category": "walk",
+          "steps": 57,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 57"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s21",
+          "category": "walk",
+          "steps": 66,
+          "frames": 162,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 66"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s21_mirror",
+          "category": "walk",
+          "steps": 52,
+          "frames": 162,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 52"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s27",
+          "category": "turn",
+          "steps": 29,
+          "frames": 104,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 29"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s34",
+          "category": "turn",
+          "steps": 69,
+          "frames": 105,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 69"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s34_mirror",
+          "category": "turn",
+          "steps": 91,
+          "frames": 105,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 91"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s44_mirror",
+          "category": "turn",
+          "steps": 86,
+          "frames": 102,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 86"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22",
+          "category": "walk",
+          "steps": 110,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 110"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22_mirror",
+          "category": "walk",
+          "steps": 160,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 160"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s24",
+          "category": "trot",
+          "steps": 46,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 46"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s24_mirror",
+          "category": "trot",
+          "steps": 51,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 51"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s41",
+          "category": "turn",
+          "steps": 59,
+          "frames": 108,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 59"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s41_mirror",
+          "category": "turn",
+          "steps": 56,
+          "frames": 108,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 56"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s46",
+          "category": "trot",
+          "steps": 47,
+          "frames": 125,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 47"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s46_mirror",
+          "category": "trot",
+          "steps": 51,
+          "frames": 125,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 51"
+        },
+        {
+          "clip": "tencent_dog_hit_001_s0",
+          "category": "turn",
+          "steps": 79,
+          "frames": 826,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 79"
+        },
+        {
+          "clip": "tencent_dog_hit_001_s0_mirror",
+          "category": "turn",
+          "steps": 85,
+          "frames": 826,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 85"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s0",
+          "category": "turn",
+          "steps": 115,
+          "frames": 179,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 115"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s0_mirror",
+          "category": "turn",
+          "steps": 125,
+          "frames": 179,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 125"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s5",
+          "category": "trot",
+          "steps": 88,
+          "frames": 396,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 88"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s5_mirror",
+          "category": "trot",
+          "steps": 197,
+          "frames": 396,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 197"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s6",
+          "category": "trot",
+          "steps": 133,
+          "frames": 140,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 133"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s6_mirror",
+          "category": "trot",
+          "steps": 20,
+          "frames": 140,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 20"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s7_mirror",
+          "category": "turn",
+          "steps": 123,
+          "frames": 128,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 123"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s8",
+          "category": "turn",
+          "steps": 110,
+          "frames": 128,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 110"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s8_mirror",
+          "category": "turn",
+          "steps": 80,
+          "frames": 128,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 80"
+        }
+      ],
+      "elapsed_s": 15.58
+    },
+    {
+      "policy": "dog-v3-servo-200ms",
+      "profile": "servo_100ms",
+      "lag_substeps": 20,
+      "clip_count": 62,
+      "completed_clips": 62,
+      "failed_clips": 0,
+      "completion_rate": 1.0,
+      "steps": 13056,
+      "frames": 13056,
+      "step_survival_rate": 1.0,
+      "step_weighted_xy_drift_m": 0.46294,
+      "step_weighted_yaw_drift_rad": 0.52464,
+      "step_weighted_joint_rmse_rad": 0.20951,
+      "failed_clip_names": [],
+      "failed_details": [],
+      "elapsed_s": 31.72
+    },
+    {
+      "policy": "dog-v4-servo-200ms-b0",
+      "profile": "servo_100ms",
+      "lag_substeps": 20,
+      "clip_count": 62,
+      "completed_clips": 60,
+      "failed_clips": 2,
+      "completion_rate": 0.9677,
+      "steps": 12633,
+      "frames": 13056,
+      "step_survival_rate": 0.9676,
+      "step_weighted_xy_drift_m": 0.45537,
+      "step_weighted_yaw_drift_rad": 0.49569,
+      "step_weighted_joint_rmse_rad": 0.21222,
+      "failed_clip_names": [
+        "ai4a_D1_053_KAN01_001_s34",
+        "ai4a_D1_ex03_KAN02_012_s22"
+      ],
+      "failed_details": [
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s34",
+          "category": "turn",
+          "steps": 65,
+          "frames": 105,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 65"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22",
+          "category": "walk",
+          "steps": 210,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 210"
+        }
+      ],
+      "elapsed_s": 24.12
+    },
+    {
+      "policy": "dog-v4-servo-200ms-b1",
+      "profile": "servo_100ms",
+      "lag_substeps": 20,
+      "clip_count": 62,
+      "completed_clips": 61,
+      "failed_clips": 1,
+      "completion_rate": 0.9839,
+      "steps": 12653,
+      "frames": 13056,
+      "step_survival_rate": 0.9691,
+      "step_weighted_xy_drift_m": 0.28327,
+      "step_weighted_yaw_drift_rad": 0.1642,
+      "step_weighted_joint_rmse_rad": 0.21669,
+      "failed_clip_names": [
+        "ai4a_D1_ex03_KAN02_012_s22_mirror"
+      ],
+      "failed_details": [
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22_mirror",
+          "category": "walk",
+          "steps": 190,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 190"
+        }
+      ],
+      "elapsed_s": 24.64
+    },
+    {
+      "policy": "dog-v3-servo-200ms",
+      "profile": "timing_200ms",
+      "lag_substeps": 40,
+      "clip_count": 62,
+      "completed_clips": 39,
+      "failed_clips": 23,
+      "completion_rate": 0.629,
+      "steps": 10227,
+      "frames": 13056,
+      "step_survival_rate": 0.7833,
+      "step_weighted_xy_drift_m": 0.37763,
+      "step_weighted_yaw_drift_rad": 0.58589,
+      "step_weighted_joint_rmse_rad": 0.26874,
+      "failed_clip_names": [
+        "ai4a_D1_013_KAN01_001_s2",
+        "ai4a_D1_047z_KAN01_004_s0_mirror",
+        "ai4a_D1_047z_KAN01_004_s4",
+        "ai4a_D1_047z_KAN01_004_s5",
+        "ai4a_D1_047z_KAN01_004_s6",
+        "ai4a_D1_053_KAN01_001_s4_mirror",
+        "ai4a_D1_053_KAN01_001_s8",
+        "ai4a_D1_053_KAN01_001_s8_mirror",
+        "ai4a_D1_053_KAN01_001_s20",
+        "ai4a_D1_053_KAN01_001_s21_mirror",
+        "ai4a_D1_053_KAN01_001_s34_mirror",
+        "ai4a_D1_ex03_KAN02_012_s15",
+        "ai4a_D1_ex03_KAN02_012_s22",
+        "ai4a_D1_ex03_KAN02_012_s22_mirror",
+        "ai4a_D1_ex03_KAN02_012_s24",
+        "ai4a_D1_ex03_KAN02_012_s24_mirror",
+        "ai4a_D1_ex03_KAN02_012_s41_mirror",
+        "ai4a_D1_ex03_KAN02_012_s46_mirror",
+        "tencent_dog_hit_001_s0_mirror",
+        "tencent_dog_star_walk_003_s5",
+        "tencent_dog_star_walk_003_s5_mirror",
+        "tencent_dog_star_walk_003_s6",
+        "tencent_dog_star_walk_003_s7_mirror"
+      ],
+      "failed_details": [
+        {
+          "clip": "ai4a_D1_013_KAN01_001_s2",
+          "category": "posture",
+          "steps": 199,
+          "frames": 199,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 199"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s0_mirror",
+          "category": "turn",
+          "steps": 161,
+          "frames": 168,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 161"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s4",
+          "category": "turn",
+          "steps": 107,
+          "frames": 111,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 107"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s5",
+          "category": "turn",
+          "steps": 93,
+          "frames": 114,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 93"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s6",
+          "category": "turn_in_place",
+          "steps": 193,
+          "frames": 260,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 193"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s4_mirror",
+          "category": "turn",
+          "steps": 145,
+          "frames": 187,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 145"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s8",
+          "category": "walk",
+          "steps": 20,
+          "frames": 159,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 20"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s8_mirror",
+          "category": "walk",
+          "steps": 88,
+          "frames": 159,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 88"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s20",
+          "category": "walk",
+          "steps": 120,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 120"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s21_mirror",
+          "category": "walk",
+          "steps": 117,
+          "frames": 162,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 117"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s34_mirror",
+          "category": "turn",
+          "steps": 86,
+          "frames": 105,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 86"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s15",
+          "category": "idle",
+          "steps": 414,
+          "frames": 499,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 414"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22",
+          "category": "walk",
+          "steps": 167,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 167"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22_mirror",
+          "category": "walk",
+          "steps": 68,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 68"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s24",
+          "category": "trot",
+          "steps": 81,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 81"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s24_mirror",
+          "category": "trot",
+          "steps": 66,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 66"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s41_mirror",
+          "category": "turn",
+          "steps": 63,
+          "frames": 108,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 63"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s46_mirror",
+          "category": "trot",
+          "steps": 75,
+          "frames": 125,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 75"
+        },
+        {
+          "clip": "tencent_dog_hit_001_s0_mirror",
+          "category": "turn",
+          "steps": 86,
+          "frames": 826,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 86"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s5",
+          "category": "trot",
+          "steps": 382,
+          "frames": 396,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 382"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s5_mirror",
+          "category": "trot",
+          "steps": 105,
+          "frames": 396,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 105"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s6",
+          "category": "trot",
+          "steps": 53,
+          "frames": 140,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 53"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s7_mirror",
+          "category": "turn",
+          "steps": 76,
+          "frames": 128,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 76"
+        }
+      ],
+      "elapsed_s": 18.92
+    },
+    {
+      "policy": "dog-v4-servo-200ms-b0",
+      "profile": "timing_200ms",
+      "lag_substeps": 40,
+      "clip_count": 62,
+      "completed_clips": 33,
+      "failed_clips": 29,
+      "completion_rate": 0.5323,
+      "steps": 8881,
+      "frames": 13056,
+      "step_survival_rate": 0.6802,
+      "step_weighted_xy_drift_m": 0.34315,
+      "step_weighted_yaw_drift_rad": 0.65985,
+      "step_weighted_joint_rmse_rad": 0.27107,
+      "failed_clip_names": [
+        "ai4a_D1_013_KAN01_001_s2_mirror",
+        "ai4a_D1_047z_KAN01_004_s0",
+        "ai4a_D1_047z_KAN01_004_s0_mirror",
+        "ai4a_D1_047z_KAN01_004_s4_mirror",
+        "ai4a_D1_047z_KAN01_004_s5",
+        "ai4a_D1_047z_KAN01_004_s5_mirror",
+        "ai4a_D1_053_KAN01_001_s4",
+        "ai4a_D1_053_KAN01_001_s4_mirror",
+        "ai4a_D1_053_KAN01_001_s8_mirror",
+        "ai4a_D1_053_KAN01_001_s19",
+        "ai4a_D1_053_KAN01_001_s19_mirror",
+        "ai4a_D1_053_KAN01_001_s20",
+        "ai4a_D1_053_KAN01_001_s20_mirror",
+        "ai4a_D1_053_KAN01_001_s21",
+        "ai4a_D1_053_KAN01_001_s27_mirror",
+        "ai4a_D1_053_KAN01_001_s34_mirror",
+        "ai4a_D1_053_KAN01_001_s40",
+        "ai4a_D1_053_KAN01_001_s44",
+        "ai4a_D1_ex03_KAN02_012_s15_mirror",
+        "ai4a_D1_ex03_KAN02_012_s22",
+        "ai4a_D1_ex03_KAN02_012_s22_mirror",
+        "ai4a_D1_ex03_KAN02_012_s41",
+        "ai4a_D1_ex03_KAN02_012_s46",
+        "tencent_dog_hit_001_s0",
+        "tencent_dog_hit_001_s0_mirror",
+        "tencent_dog_star_walk_003_s0",
+        "tencent_dog_star_walk_003_s5",
+        "tencent_dog_star_walk_003_s6",
+        "tencent_dog_star_walk_003_s8"
+      ],
+      "failed_details": [
+        {
+          "clip": "ai4a_D1_013_KAN01_001_s2_mirror",
+          "category": "posture",
+          "steps": 199,
+          "frames": 199,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 199"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s0",
+          "category": "turn",
+          "steps": 105,
+          "frames": 168,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 105"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s0_mirror",
+          "category": "turn",
+          "steps": 56,
+          "frames": 168,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 56"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s4_mirror",
+          "category": "turn",
+          "steps": 57,
+          "frames": 111,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 57"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s5",
+          "category": "turn",
+          "steps": 61,
+          "frames": 114,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 61"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s5_mirror",
+          "category": "turn",
+          "steps": 83,
+          "frames": 114,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 83"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s4",
+          "category": "turn",
+          "steps": 68,
+          "frames": 187,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 68"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s4_mirror",
+          "category": "turn",
+          "steps": 65,
+          "frames": 187,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 65"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s8_mirror",
+          "category": "walk",
+          "steps": 83,
+          "frames": 159,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 83"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s19",
+          "category": "turn",
+          "steps": 64,
+          "frames": 103,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 64"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s19_mirror",
+          "category": "turn",
+          "steps": 98,
+          "frames": 103,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 98"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s20",
+          "category": "walk",
+          "steps": 42,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 42"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s20_mirror",
+          "category": "walk",
+          "steps": 90,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 90"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s21",
+          "category": "walk",
+          "steps": 96,
+          "frames": 162,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 96"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s27_mirror",
+          "category": "turn",
+          "steps": 74,
+          "frames": 104,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 74"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s34_mirror",
+          "category": "turn",
+          "steps": 56,
+          "frames": 105,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 56"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s40",
+          "category": "idle",
+          "steps": 253,
+          "frames": 267,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 253"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s44",
+          "category": "turn",
+          "steps": 51,
+          "frames": 102,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 51"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s15_mirror",
+          "category": "idle",
+          "steps": 315,
+          "frames": 499,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 315"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22",
+          "category": "walk",
+          "steps": 50,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 50"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22_mirror",
+          "category": "walk",
+          "steps": 167,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 167"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s41",
+          "category": "turn",
+          "steps": 61,
+          "frames": 108,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 61"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s46",
+          "category": "trot",
+          "steps": 90,
+          "frames": 125,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 90"
+        },
+        {
+          "clip": "tencent_dog_hit_001_s0",
+          "category": "turn",
+          "steps": 79,
+          "frames": 826,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 79"
+        },
+        {
+          "clip": "tencent_dog_hit_001_s0_mirror",
+          "category": "turn",
+          "steps": 67,
+          "frames": 826,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 67"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s0",
+          "category": "turn",
+          "steps": 110,
+          "frames": 179,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 110"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s5",
+          "category": "trot",
+          "steps": 114,
+          "frames": 396,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 114"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s6",
+          "category": "trot",
+          "steps": 102,
+          "frames": 140,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 102"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s8",
+          "category": "turn",
+          "steps": 79,
+          "frames": 128,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 79"
+        }
+      ],
+      "elapsed_s": 16.18
+    },
+    {
+      "policy": "dog-v4-servo-200ms-b1",
+      "profile": "timing_200ms",
+      "lag_substeps": 40,
+      "clip_count": 62,
+      "completed_clips": 36,
+      "failed_clips": 26,
+      "completion_rate": 0.5806,
+      "steps": 9116,
+      "frames": 13056,
+      "step_survival_rate": 0.6982,
+      "step_weighted_xy_drift_m": 0.18931,
+      "step_weighted_yaw_drift_rad": 0.28945,
+      "step_weighted_joint_rmse_rad": 0.26367,
+      "failed_clip_names": [
+        "ai4a_D1_047z_KAN01_004_s0",
+        "ai4a_D1_047z_KAN01_004_s4",
+        "ai4a_D1_047z_KAN01_004_s5_mirror",
+        "ai4a_D1_053_KAN01_001_s4",
+        "ai4a_D1_053_KAN01_001_s4_mirror",
+        "ai4a_D1_053_KAN01_001_s8",
+        "ai4a_D1_053_KAN01_001_s8_mirror",
+        "ai4a_D1_053_KAN01_001_s19",
+        "ai4a_D1_053_KAN01_001_s19_mirror",
+        "ai4a_D1_053_KAN01_001_s20",
+        "ai4a_D1_053_KAN01_001_s34_mirror",
+        "ai4a_D1_053_KAN01_001_s44",
+        "ai4a_D1_ex03_KAN02_012_s22",
+        "ai4a_D1_ex03_KAN02_012_s22_mirror",
+        "ai4a_D1_ex03_KAN02_012_s24",
+        "ai4a_D1_ex03_KAN02_012_s24_mirror",
+        "ai4a_D1_ex03_KAN02_012_s41",
+        "ai4a_D1_ex03_KAN02_012_s41_mirror",
+        "ai4a_D1_ex03_KAN02_012_s46_mirror",
+        "tencent_dog_hit_001_s0",
+        "tencent_dog_hit_001_s0_mirror",
+        "tencent_dog_star_walk_003_s0",
+        "tencent_dog_star_walk_003_s0_mirror",
+        "tencent_dog_star_walk_003_s5",
+        "tencent_dog_star_walk_003_s5_mirror",
+        "tencent_dog_star_walk_003_s6"
+      ],
+      "failed_details": [
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s0",
+          "category": "turn",
+          "steps": 144,
+          "frames": 168,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 144"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s4",
+          "category": "turn",
+          "steps": 43,
+          "frames": 111,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 43"
+        },
+        {
+          "clip": "ai4a_D1_047z_KAN01_004_s5_mirror",
+          "category": "turn",
+          "steps": 35,
+          "frames": 114,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 35"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s4",
+          "category": "turn",
+          "steps": 85,
+          "frames": 187,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 85"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s4_mirror",
+          "category": "turn",
+          "steps": 145,
+          "frames": 187,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 145"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s8",
+          "category": "walk",
+          "steps": 127,
+          "frames": 159,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 127"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s8_mirror",
+          "category": "walk",
+          "steps": 44,
+          "frames": 159,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 44"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s19",
+          "category": "turn",
+          "steps": 83,
+          "frames": 103,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 83"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s19_mirror",
+          "category": "turn",
+          "steps": 87,
+          "frames": 103,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 87"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s20",
+          "category": "walk",
+          "steps": 94,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 94"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s34_mirror",
+          "category": "turn",
+          "steps": 98,
+          "frames": 105,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 98"
+        },
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s44",
+          "category": "turn",
+          "steps": 77,
+          "frames": 102,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 77"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22",
+          "category": "walk",
+          "steps": 105,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 105"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s22_mirror",
+          "category": "walk",
+          "steps": 77,
+          "frames": 593,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 77"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s24",
+          "category": "trot",
+          "steps": 76,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 76"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s24_mirror",
+          "category": "trot",
+          "steps": 39,
+          "frames": 122,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 39"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s41",
+          "category": "turn",
+          "steps": 70,
+          "frames": 108,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 70"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s41_mirror",
+          "category": "turn",
+          "steps": 92,
+          "frames": 108,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 92"
+        },
+        {
+          "clip": "ai4a_D1_ex03_KAN02_012_s46_mirror",
+          "category": "trot",
+          "steps": 125,
+          "frames": 125,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 125"
+        },
+        {
+          "clip": "tencent_dog_hit_001_s0",
+          "category": "turn",
+          "steps": 154,
+          "frames": 826,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 154"
+        },
+        {
+          "clip": "tencent_dog_hit_001_s0_mirror",
+          "category": "turn",
+          "steps": 128,
+          "frames": 826,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 128"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s0",
+          "category": "turn",
+          "steps": 85,
+          "frames": 179,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 85"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s0_mirror",
+          "category": "turn",
+          "steps": 124,
+          "frames": 179,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 124"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s5",
+          "category": "trot",
+          "steps": 55,
+          "frames": 396,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 55"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s5_mirror",
+          "category": "trot",
+          "steps": 104,
+          "frames": 396,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 104"
+        },
+        {
+          "clip": "tencent_dog_star_walk_003_s6",
+          "category": "trot",
+          "steps": 97,
+          "frames": 140,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 97"
+        }
+      ],
+      "elapsed_s": 16.43
+    },
+    {
+      "policy": "dog-v3-servo-200ms",
+      "profile": "servo_200ms",
+      "lag_substeps": 40,
+      "clip_count": 62,
+      "completed_clips": 61,
+      "failed_clips": 1,
+      "completion_rate": 0.9839,
+      "steps": 12939,
+      "frames": 13056,
+      "step_survival_rate": 0.991,
+      "step_weighted_xy_drift_m": 0.45388,
+      "step_weighted_yaw_drift_rad": 0.5332,
+      "step_weighted_joint_rmse_rad": 0.21378,
+      "failed_clip_names": [
+        "ai4a_D1_053_KAN01_001_s8"
+      ],
+      "failed_details": [
+        {
+          "clip": "ai4a_D1_053_KAN01_001_s8",
+          "category": "walk",
+          "steps": 42,
+          "frames": 159,
+          "failure_reason": "Root height or orientation error exceeded the limit at frame 42"
+        }
+      ],
+      "elapsed_s": 26.77
+    },
+    {
+      "policy": "dog-v4-servo-200ms-b0",
+      "profile": "servo_200ms",
+      "lag_substeps": 40,
+      "clip_count": 62,
+      "completed_clips": 62,
+      "failed_clips": 0,
+      "completion_rate": 1.0,
+      "steps": 13056,
+      "frames": 13056,
+      "step_survival_rate": 1.0,
+      "step_weighted_xy_drift_m": 0.48409,
+      "step_weighted_yaw_drift_rad": 0.52088,
+      "step_weighted_joint_rmse_rad": 0.2105,
+      "failed_clip_names": [],
+      "failed_details": [],
+      "elapsed_s": 26.96
+    },
+    {
+      "policy": "dog-v4-servo-200ms-b1",
+      "profile": "servo_200ms",
+      "lag_substeps": 40,
+      "clip_count": 62,
+      "completed_clips": 62,
+      "failed_clips": 0,
+      "completion_rate": 1.0,
+      "steps": 13056,
+      "frames": 13056,
+      "step_survival_rate": 1.0,
+      "step_weighted_xy_drift_m": 0.2795,
+      "step_weighted_yaw_drift_rad": 0.14958,
+      "step_weighted_joint_rmse_rad": 0.18672,
+      "failed_clip_names": [],
+      "failed_details": [],
+      "elapsed_s": 29.97
+    }
+  ]
+}
