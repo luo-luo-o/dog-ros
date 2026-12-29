@@ -1,0 +1,55 @@
+{
+  "name": "dog-v3-servo-100ms",
+  "model": "policy.onnx",
+  "sha256": "c2a1ed109442e56bbbf3394fefa02175d20fc47bef8341040dff01e7c5696a9f",
+  "checkpoint_sha256": "399146c78a4c56b9bd52b15dbf2f7dd0592d19e8aecc5251bcba7b893815ec7c",
+  "source_revision": "31491d6e9286a3e8fe56abd2117d8225a9a071c4",
+  "default_clip": "ai4a_D1_ex03_KAN02_012_s20",
+  "clip_sha256": "7fcdc9e3931afa48f611cd6775b8180481625e69d4be8c62df5f812f079e5d2e",
+  "joint_names": [
+    "FL_hip_joint",
+    "FL_thigh_joint",
+    "FL_calf_joint",
+    "FR_hip_joint",
+    "FR_thigh_joint",
+    "FR_calf_joint",
+    "RL_hip_joint",
+    "RL_thigh_joint",
+    "RL_calf_joint",
+    "RR_hip_joint",
+    "RR_thigh_joint",
+    "RR_calf_joint"
+  ],
+  "home": [
+    0.0,
+    0.5292036533355713,
+    -1.481744408607483,
+    0.0,
+    0.5292036533355713,
+    -1.481744408607483,
+    0.0,
+    0.8292036652565002,
+    -1.5817443132400513,
+    0.0,
+    0.8707963228225708,
+    -1.6233370304107666
+  ],
+  "period_ns": 20000000,
+  "history_frames": 10,
+  "goal_frames": 10,
+  "action_scale": 0.25,
+  "input_shapes": {
+    "obs_history": [
+      1,
+      420
+    ],
+    "goal": [
+      1,
+      340
+    ]
+  },
+  "output_shape": [
+    1,
+    12
+  ]
+}
