@@ -221,3 +221,11 @@ training_repo="$HOME/workspace/supermimic-quadruped"
 ## 资料来源
 
 默认参考动作来自 AI4Animation 的狗动作捕捉数据，经 SuperMimic 训练仓库重定向到当前骨架。原仓库的 `THIRD_PARTY_NOTICES.md` 将该数据标为 CC BY-NC 4.0 并注明研究和教育用途，也记录了训练所用 Tencent 数据的研究用途限制。运动库与训练权重的来源和适用条款参见原仓库的 `THIRD_PARTY_NOTICES.md`、`configs/sources.yaml` 与 `LICENSE`。训练仓库只用于溯源和复现，迁移后的运行依赖由当前工作空间的镜像定义管理。
+
+## v4 闭环仿真对照（`dog-v3-servo-200ms`，2026-12-29）
+
+新增四个 Colab 训练导出部署包（`dog-v3-baseline`、`dog-v3-timing-100ms`、`dog-v3-servo-100ms`、`dog-v3-servo-200ms`），未修改 `dog-v2` 与 `active`。在 `dog-ros:sim` 容器内完成 5 策略 × 5 执行工况（含 `timing_200ms` 与 `servo_200ms`）基准测试、62 条留出集只读挂载对照及 14 条 `1280×720 @ 50 fps` 近景视频目检（14/14 `PASS`）：
+
+- 全部 5 个版本显式 `ros2 run dog_policy policy check` 通过，`unittest` **13/13**、`tests/ros_smoke.py`（`max_diff = 0.00e+00`）通过。
+- `dog-v3-servo-200ms` 在容器留出集 `servo_100ms` 下 **62/62（100.0%）**、`servo_200ms` 下 **61/62（98.4%）** 存活（唯一失败 `ai4a_D1_053_KAN01_001_s8` @ f42），关节 RMSE 最优（`0.21378 rad`）；但在 `servo_200ms` 下漂移偏大（`xy 0.45388 m / yaw 0.53320 rad`）、遥控直行保守（`0.14 m/s` 档 `-0.017 m`），去掉舵机低通后的 `timing_100ms/200ms` 下跌至 `58.1% / 62.9%`。
+- 完整报告与原始数据：[sim_inference_report.md](../out/sim_eval_v4/sim_inference_report.md) · [benchmark_results.json](../out/sim_eval_v4/benchmark_results.json) · [holdout62_results.json](../out/sim_eval_v4/holdout62_results.json)（大体积 `.mp4` 视频保存在本地 `out/sim_eval_v4/videos/`，已由 `.gitignore` 排除）。

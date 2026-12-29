@@ -6,3 +6,6 @@ install/
 log/
 *.egg-info/
 .docker-runtime/
+out/*/_tmp*/
+out/*/videos/
+*.rgb
